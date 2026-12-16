@@ -1,4 +1,4 @@
-Last run: 2026-12-15 05:02:07 CET
+Last run: 2026-12-16 05:02:06 CET
 Host: azure-eu
 Script: fetch_ETFs.sh
 Source: EODHD
